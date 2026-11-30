@@ -1,0 +1,18 @@
+# Dataset : pas dans Git pour l'instant
+data/
+
+# Environnement virtuel Python (se recrée sur chaque PC)
+venv/
+
+# Fichiers temporaires de Python et Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Secrets (clés d'API, mots de passe)
+.env
+
+# Notes personnelles (restent seulement sur mon PC)
+CLAUDE.md
+DERNIERE_ETAPE.md
+TODO.md
