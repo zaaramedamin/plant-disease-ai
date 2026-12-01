@@ -1,0 +1,15 @@
+﻿Mesure,CNN maison,MobileNet
+Accuracy (test),95.01%,98.34%
+Accuracy équilibrée (test),95.06%,98.35%
+Précision macro (test),0.9506,0.9839
+Rappel macro (test),0.9506,0.9835
+F1-score macro (test),0.9499,0.9835
+Coefficient de Matthews (test),0.9447,0.9815
+Erreurs (test),81 sur 1622,27 sur 1622
+Accuracy (validation),96.62%,99.08%
+Époques (meilleure),25 (23),15 (15)
+Temps d'entraînement,8.6 min,3.3 min
+Paramètres,391 466,1 528 106
+Taille du fichier,1.6 Mo,6.3 Mo
+Prédiction d'une image (CPU),10.7 ms,6.3 ms
+Prédiction d'une image (GPU),1.0 ms,4.5 ms
