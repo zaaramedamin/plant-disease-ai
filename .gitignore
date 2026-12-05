@@ -1,5 +1,6 @@
-# Dataset : pas dans Git pour l'instant
-data/
+# Dataset (à télécharger) ; la séparation train/val/test est versionnée
+data/*
+!data/split.csv
 
 # Environnement virtuel Python (se recrée sur chaque PC)
 venv/
@@ -12,7 +13,8 @@ __pycache__/
 # Secrets (clés d'API, mots de passe)
 .env
 
-# Notes personnelles (restent seulement sur mon PC)
+# Notes personnelles 
 CLAUDE.md
 DERNIERE_ETAPE.md
 TODO.md
+RESUME_PROJET_PRESENTATION.md
